@@ -1,0 +1,9 @@
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
+
+# Raw weekly exports and mentor lists aren't needed to run the deployed site
+# (the site only reads site/data.json and site/shift_edits.json) and contain
+# student PII we don't need duplicated in git history.
+data/

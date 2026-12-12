@@ -1,0 +1,457 @@
+{
+  "edits_pct_threshold": 8,
+  "teams": {
+    "Team 27": {
+      "generated_at": "2026-12-12T04:06:05.973117+00:00",
+      "students": [
+        {
+          "name": "Benjamin Jasper",
+          "team": "Team 27",
+          "self_adjustments": 4,
+          "self_added_shifts": 26,
+          "total_edits": 30,
+          "edits_pct": 70.0,
+          "flagged": true
+        },
+        {
+          "name": "Teanna Harris",
+          "team": "Team 27",
+          "self_adjustments": 25,
+          "self_added_shifts": 4,
+          "total_edits": 29,
+          "edits_pct": 54.0,
+          "flagged": true
+        },
+        {
+          "name": "Ruben Cruz",
+          "team": "Team 27",
+          "self_adjustments": 20,
+          "self_added_shifts": 5,
+          "total_edits": 25,
+          "edits_pct": 53.0,
+          "flagged": true
+        },
+        {
+          "name": "Yasmin Greene",
+          "team": "Team 27",
+          "self_adjustments": 12,
+          "self_added_shifts": 12,
+          "total_edits": 24,
+          "edits_pct": 48.0,
+          "flagged": true
+        },
+        {
+          "name": "Miatz Saint-Fleur",
+          "team": "Team 27",
+          "self_adjustments": 26,
+          "self_added_shifts": 0,
+          "total_edits": 26,
+          "edits_pct": 36.0,
+          "flagged": true
+        },
+        {
+          "name": "Leah Dunn",
+          "team": "Team 27",
+          "self_adjustments": 6,
+          "self_added_shifts": 8,
+          "total_edits": 14,
+          "edits_pct": 34.0,
+          "flagged": true
+        },
+        {
+          "name": "Emily Filpo",
+          "team": "Team 27",
+          "self_adjustments": 15,
+          "self_added_shifts": 0,
+          "total_edits": 15,
+          "edits_pct": 26.0,
+          "flagged": true
+        },
+        {
+          "name": "Bisola Babatunde",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 9,
+          "total_edits": 10,
+          "edits_pct": 20.0,
+          "flagged": true
+        },
+        {
+          "name": "Odalys Ortiz",
+          "team": "Team 27",
+          "self_adjustments": 7,
+          "self_added_shifts": 0,
+          "total_edits": 7,
+          "edits_pct": 13.0,
+          "flagged": true
+        },
+        {
+          "name": "Lejla Brka",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 5,
+          "total_edits": 6,
+          "edits_pct": 12.0,
+          "flagged": true
+        },
+        {
+          "name": "Ian Kandzora",
+          "team": "Team 27",
+          "self_adjustments": 2,
+          "self_added_shifts": 4,
+          "total_edits": 6,
+          "edits_pct": 11.0,
+          "flagged": true
+        },
+        {
+          "name": "Tyreka Davis",
+          "team": "Team 27",
+          "self_adjustments": 3,
+          "self_added_shifts": 3,
+          "total_edits": 6,
+          "edits_pct": 10.0,
+          "flagged": true
+        },
+        {
+          "name": "Thi Dam",
+          "team": "Team 27",
+          "self_adjustments": 3,
+          "self_added_shifts": 2,
+          "total_edits": 5,
+          "edits_pct": 10.0,
+          "flagged": true
+        },
+        {
+          "name": "Kaitlin Gradberg",
+          "team": "Team 27",
+          "self_adjustments": 2,
+          "self_added_shifts": 3,
+          "total_edits": 5,
+          "edits_pct": 9.0,
+          "flagged": true
+        },
+        {
+          "name": "Daniel Foo",
+          "team": "Team 27",
+          "self_adjustments": 4,
+          "self_added_shifts": 0,
+          "total_edits": 4,
+          "edits_pct": 7.0,
+          "flagged": false
+        },
+        {
+          "name": "Donald Boston",
+          "team": "Team 27",
+          "self_adjustments": 3,
+          "self_added_shifts": 0,
+          "total_edits": 3,
+          "edits_pct": 6.0,
+          "flagged": false
+        },
+        {
+          "name": "Kierra Cartright",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 0,
+          "total_edits": 1,
+          "edits_pct": 6.0,
+          "flagged": false
+        },
+        {
+          "name": "Demarques Sanders",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 0,
+          "total_edits": 1,
+          "edits_pct": 6.0,
+          "flagged": false
+        },
+        {
+          "name": "Senah Abu-Samra",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 1,
+          "total_edits": 2,
+          "edits_pct": 4.0,
+          "flagged": false
+        },
+        {
+          "name": "Shania Schmitz",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 1,
+          "total_edits": 2,
+          "edits_pct": 4.0,
+          "flagged": false
+        },
+        {
+          "name": "Jiali Sun",
+          "team": "Team 27",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 4.0,
+          "flagged": false
+        },
+        {
+          "name": "Juliana Spricigo",
+          "team": "Team 27",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 3.0,
+          "flagged": false
+        },
+        {
+          "name": "Kimberly Boit",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 0,
+          "total_edits": 1,
+          "edits_pct": 2.0,
+          "flagged": false
+        },
+        {
+          "name": "Jehri Buss",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 0,
+          "total_edits": 1,
+          "edits_pct": 2.0,
+          "flagged": false
+        },
+        {
+          "name": "Ayyob Dahmash",
+          "team": "Team 27",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 2.0,
+          "flagged": false
+        },
+        {
+          "name": "Graham Danemayer",
+          "team": "Team 27",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 2.0,
+          "flagged": false
+        },
+        {
+          "name": "Tia Muller",
+          "team": "Team 27",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 2.0,
+          "flagged": false
+        },
+        {
+          "name": "Grace Park",
+          "team": "Team 27",
+          "self_adjustments": 1,
+          "self_added_shifts": 0,
+          "total_edits": 1,
+          "edits_pct": 2.0,
+          "flagged": false
+        },
+        {
+          "name": "Eric Rush",
+          "team": "Team 27",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 2.0,
+          "flagged": false
+        }
+      ]
+    },
+    "Team 28": {
+      "generated_at": "2026-12-12T04:21:18.921169+00:00",
+      "students": [
+        {
+          "name": "Lauren Davis",
+          "team": "Team 28",
+          "self_adjustments": 8,
+          "self_added_shifts": 2,
+          "total_edits": 10,
+          "edits_pct": 33.0,
+          "flagged": true
+        },
+        {
+          "name": "Lisa Conlin",
+          "team": "Team 28",
+          "self_adjustments": 4,
+          "self_added_shifts": 4,
+          "total_edits": 8,
+          "edits_pct": 33.0,
+          "flagged": true
+        },
+        {
+          "name": "Estella Wilmarth",
+          "team": "Team 28",
+          "self_adjustments": 5,
+          "self_added_shifts": 1,
+          "total_edits": 6,
+          "edits_pct": 27.0,
+          "flagged": true
+        },
+        {
+          "name": "Shanique Mullings",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 3,
+          "total_edits": 5,
+          "edits_pct": 26.0,
+          "flagged": true
+        },
+        {
+          "name": "Judith Almaguer",
+          "team": "Team 28",
+          "self_adjustments": 6,
+          "self_added_shifts": 0,
+          "total_edits": 6,
+          "edits_pct": 23.0,
+          "flagged": true
+        },
+        {
+          "name": "Rachel Hogan",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 2,
+          "total_edits": 4,
+          "edits_pct": 20.0,
+          "flagged": true
+        },
+        {
+          "name": "Retz Nallie Michel",
+          "team": "Team 28",
+          "self_adjustments": 3,
+          "self_added_shifts": 0,
+          "total_edits": 3,
+          "edits_pct": 17.0,
+          "flagged": true
+        },
+        {
+          "name": "Michael Awotula",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 9.0,
+          "flagged": true
+        },
+        {
+          "name": "Kourtney Rodgers",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 8.0,
+          "flagged": true
+        },
+        {
+          "name": "Omolara Shola-Elufisan",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 8.0,
+          "flagged": true
+        },
+        {
+          "name": "Anna Gil",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 7.0,
+          "flagged": false
+        },
+        {
+          "name": "Brooke Rassel",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 7.0,
+          "flagged": false
+        },
+        {
+          "name": "Samuel Salgado",
+          "team": "Team 28",
+          "self_adjustments": 2,
+          "self_added_shifts": 0,
+          "total_edits": 2,
+          "edits_pct": 7.0,
+          "flagged": false
+        },
+        {
+          "name": "Troy Bennett",
+          "team": "Team 28",
+          "self_adjustments": 1,
+          "self_added_shifts": 0,
+          "total_edits": 1,
+          "edits_pct": 5.0,
+          "flagged": false
+        },
+        {
+          "name": "Liz Bien-Aime",
+          "team": "Team 28",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 5.0,
+          "flagged": false
+        },
+        {
+          "name": "Anthony Cason",
+          "team": "Team 28",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 5.0,
+          "flagged": false
+        },
+        {
+          "name": "Dyquan Cooper",
+          "team": "Team 28",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 4.0,
+          "flagged": false
+        },
+        {
+          "name": "Kate Mansfield",
+          "team": "Team 28",
+          "self_adjustments": 1,
+          "self_added_shifts": 0,
+          "total_edits": 1,
+          "edits_pct": 4.0,
+          "flagged": false
+        },
+        {
+          "name": "Sunwoo Kim",
+          "team": "Team 28",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 3.0,
+          "flagged": false
+        },
+        {
+          "name": "Zhaine Marie Toda",
+          "team": "Team 28",
+          "self_adjustments": 0,
+          "self_added_shifts": 1,
+          "total_edits": 1,
+          "edits_pct": 3.0,
+          "flagged": false
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-12-12T04:21:18.921704+00:00"
+}
