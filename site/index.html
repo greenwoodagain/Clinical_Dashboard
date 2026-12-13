@@ -3,53 +3,19 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Clinical Hours Dashboard</title>
+<title>Clinical Training Dashboard</title>
 <link rel="stylesheet" href="styles.css" />
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
 </head>
 <body>
   <header>
-    <div class="header-row">
-      <h1>Clinical Hours Dashboard</h1>
-      <button id="shift-edits-btn" class="shift-edits-btn">View Shift Edits</button>
-    </div>
-    <p id="generated-at" class="meta"></p>
+    <h1>Clinical Training Dashboard</h1>
   </header>
 
-  <div id="hours-view">
-    <nav id="team-tabs" class="tabs"></nav>
-    <nav id="mentor-tabs" class="tabs tabs-secondary"></nav>
-
-    <main>
-      <div class="summary" id="summary"></div>
-      <table id="student-table">
-        <thead>
-          <tr>
-            <th>Student</th>
-            <th>Team</th>
-            <th>Level</th>
-            <th>Mentor</th>
-            <th>Shifts (30d)</th>
-            <th>Total Hours (30d)</th>
-            <th>Avg Weekly Hours</th>
-            <th>Avg Shift Length</th>
-            <th>Status</th>
-          </tr>
-        </thead>
-        <tbody id="student-table-body"></tbody>
-      </table>
-
-      <div id="charts-container"></div>
-    </main>
-  </div>
-
-  <div id="shift-edits-view" class="hidden">
-    <main>
-      <h2 class="view-title">Shift Edits <span class="chart-sub">(flagged at ≥ 8% of shifts edited over a rolling 3-month period)</span></h2>
-      <div id="shift-edits-tables"></div>
-    </main>
-  </div>
-
-  <script src="app.js"></script>
+  <main>
+    <nav class="landing-nav">
+      <a class="landing-btn" href="hours.html">Clinical Hours by Cohort</a>
+      <a class="landing-btn" href="shift-edits.html">Shift Edits by Cohort</a>
+    </nav>
+  </main>
 </body>
 </html>

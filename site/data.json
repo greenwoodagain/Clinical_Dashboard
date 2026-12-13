@@ -3,9 +3,8 @@
   "min_shifts_30_days": 14,
   "teams": {
     "Team 27": {
-      "generated_at": "2026-12-12T03:48:12.126277+00:00",
+      "generated_at": "2026-12-13T00:08:02.333462+00:00",
       "mentors": [
-        "Andrew Briggs MSN CRNA",
         "Dr. Daniel King",
         "Dr. Franklin McShane",
         "Dr. Jennifer Greenwood",
@@ -20,7 +19,8 @@
         "Dr. Peter Kallio",
         "Dr. Ryan MacCracken",
         "Dr. Stephen Flaherty",
-        "Romelyn Briggs MSN CRNA"
+        "Instructor Andy Briggs",
+        "Instructor Romy Briggs"
       ],
       "students": [
         {
@@ -69,7 +69,7 @@
           "name": "Benjamin Jasper",
           "team": "Team 27",
           "level": "PGY-2",
-          "mentor": "Andrew Briggs MSN CRNA",
+          "mentor": "Instructor Andy Briggs",
           "total_shifts": 15,
           "total_hours": 163.54,
           "avg_shift_length": 10.9,
@@ -195,7 +195,7 @@
           "name": "Donald Boston",
           "team": "Team 27",
           "level": "PGY-2",
-          "mentor": "Andrew Briggs MSN CRNA",
+          "mentor": "Instructor Andy Briggs",
           "total_shifts": 18,
           "total_hours": 157.58,
           "avg_shift_length": 8.75,
@@ -419,7 +419,7 @@
           "name": "Keasmine Henderson",
           "team": "Team 27",
           "level": "PGY-2",
-          "mentor": "Romelyn Briggs MSN CRNA",
+          "mentor": "Instructor Romy Briggs",
           "total_shifts": 15,
           "total_hours": 163.49,
           "avg_shift_length": 10.9,
@@ -587,7 +587,7 @@
           "name": "Shania Schmitz",
           "team": "Team 27",
           "level": "PGY-2",
-          "mentor": "Romelyn Briggs MSN CRNA",
+          "mentor": "Instructor Romy Briggs",
           "total_shifts": 12,
           "total_hours": 117.45,
           "avg_shift_length": 9.79,
@@ -670,7 +670,7 @@
       ]
     },
     "Team 28": {
-      "generated_at": "2026-12-12T03:48:12.265939+00:00",
+      "generated_at": "2026-12-13T00:08:02.388240+00:00",
       "mentors": [
         "Dr. Anderson",
         "Dr. Atencio",
@@ -686,9 +686,9 @@
         "Dr. Privette",
         "Dr. Tierney",
         "Dr. Zeina",
-        "Professor Andrew Briggs",
-        "Professor Romelyn Briggs",
-        "Professor Unique Laylor"
+        "Instructor Andy Briggs",
+        "Instructor Romy Briggs",
+        "Instructor U Laylor"
       ],
       "students": [
         {
@@ -765,7 +765,7 @@
           "name": "Brendan Williams",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Andrew Briggs",
+          "mentor": "Instructor Andy Briggs",
           "total_shifts": 15,
           "total_hours": 138.29,
           "avg_shift_length": 9.22,
@@ -807,7 +807,7 @@
           "name": "Catherine Diane Sebastian",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Romelyn Briggs",
+          "mentor": "Instructor Romy Briggs",
           "total_shifts": 17,
           "total_hours": 166.29,
           "avg_shift_length": 9.78,
@@ -849,7 +849,7 @@
           "name": "Corrine DelCore",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Andrew Briggs",
+          "mentor": "Instructor Andy Briggs",
           "total_shifts": 18,
           "total_hours": 156.43,
           "avg_shift_length": 8.69,
@@ -891,7 +891,7 @@
           "name": "Demetri Fisher",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Unique Laylor",
+          "mentor": "Instructor U Laylor",
           "total_shifts": 21,
           "total_hours": 187.1,
           "avg_shift_length": 8.91,
@@ -1003,7 +1003,7 @@
           "name": "Jeremiah Nance",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Romelyn Briggs",
+          "mentor": "Instructor Romy Briggs",
           "total_shifts": 15,
           "total_hours": 158.96,
           "avg_shift_length": 10.6,
@@ -1031,7 +1031,7 @@
           "name": "Kate Mansfield",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Unique Laylor",
+          "mentor": "Instructor U Laylor",
           "total_shifts": 18,
           "total_hours": 147.2,
           "avg_shift_length": 8.18,
@@ -1157,7 +1157,7 @@
           "name": "Michael Awotula",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Unique Laylor",
+          "mentor": "Instructor U Laylor",
           "total_shifts": 19,
           "total_hours": 182.34,
           "avg_shift_length": 9.6,
@@ -1353,7 +1353,7 @@
           "name": "Steven Fogle",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Romelyn Briggs",
+          "mentor": "Instructor Romy Briggs",
           "total_shifts": 14,
           "total_hours": 171.81,
           "avg_shift_length": 12.27,
@@ -1395,7 +1395,7 @@
           "name": "Troy Bennett",
           "team": "Team 28",
           "level": "PGY-2",
-          "mentor": "Professor Andrew Briggs",
+          "mentor": "Instructor Andy Briggs",
           "total_shifts": 16,
           "total_hours": 154.88,
           "avg_shift_length": 9.68,
@@ -1422,5 +1422,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T03:48:12.266349+00:00"
+  "generated_at": "2026-12-13T00:08:02.388628+00:00"
 }

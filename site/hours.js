@@ -1,83 +1,36 @@
 let allData = { teams: {} };
-let shiftEditsData = { teams: {} };
 let activeTeam = "All Teams";
 let activeMentor = "All";
 
 async function loadData() {
-  const [hoursRes, editsRes] = await Promise.all([
-    fetch("data.json", { cache: "no-store" }),
-    fetch("shift_edits.json", { cache: "no-store" }),
-  ]);
-  allData = await hoursRes.json();
-  shiftEditsData = await editsRes.json();
+  const res = await fetch("data.json", { cache: "no-store" });
+  allData = await res.json();
   renderGeneratedAt();
   renderTeamTabs();
   renderMentorTabs();
   renderTable();
   renderCharts();
-  renderShiftEdits();
-  setupViewToggle();
+  setupMentorToggle();
 }
 
-function setupViewToggle() {
-  const btn = document.getElementById("shift-edits-btn");
-  const hoursView = document.getElementById("hours-view");
-  const editsView = document.getElementById("shift-edits-view");
+function setupMentorToggle() {
+  const btn = document.getElementById("mentor-toggle-btn");
+  const nav = document.getElementById("mentor-tabs");
 
   btn.onclick = () => {
-    const showingEdits = !editsView.classList.contains("hidden");
-    if (showingEdits) {
-      editsView.classList.add("hidden");
-      hoursView.classList.remove("hidden");
-      btn.textContent = "View Shift Edits";
+    const isHidden = nav.classList.contains("hidden");
+    if (isHidden) {
+      nav.classList.remove("hidden");
+      btn.textContent = "Hide Mentors";
     } else {
-      editsView.classList.remove("hidden");
-      hoursView.classList.add("hidden");
-      btn.textContent = "Back to Hours Dashboard";
+      nav.classList.add("hidden");
+      btn.textContent = "Display by Mentor";
+      activeMentor = "All";
+      renderMentorTabs();
+      renderTable();
+      renderCharts();
     }
   };
-}
-
-function renderShiftEdits() {
-  const container = document.getElementById("shift-edits-tables");
-  container.innerHTML = "";
-
-  Object.keys(shiftEditsData.teams).forEach((team) => {
-    const students = shiftEditsData.teams[team].students;
-
-    const section = document.createElement("section");
-    section.className = "edits-table-section";
-    section.innerHTML = `
-      <h3>${team}</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Student</th>
-            <th>Self-Adjustments</th>
-            <th>Self-Added Shifts</th>
-            <th>Total Edits</th>
-            <th>Edits %</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${students
-            .map(
-              (s) => `
-            <tr>
-              <td>${s.name}</td>
-              <td>${s.self_adjustments}</td>
-              <td>${s.self_added_shifts}</td>
-              <td>${s.total_edits}</td>
-              <td class="${s.flagged ? "flagged-cell" : ""}">${s.edits_pct}%</td>
-            </tr>
-          `
-            )
-            .join("")}
-        </tbody>
-      </table>
-    `;
-    container.appendChild(section);
-  });
 }
 
 function allStudents() {

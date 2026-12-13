@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Clinical Hours by Cohort</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+</head>
+<body>
+  <header>
+    <a class="back-link" href="index.html">&larr; Clinical Training Dashboard</a>
+    <h1>Clinical Hours by Cohort</h1>
+    <p id="generated-at" class="meta"></p>
+  </header>
+
+  <nav id="team-tabs" class="tabs"></nav>
+  <button id="mentor-toggle-btn" class="mentor-toggle-btn">Display by Mentor</button>
+  <nav id="mentor-tabs" class="tabs tabs-secondary hidden"></nav>
+
+  <main>
+    <div class="summary" id="summary"></div>
+    <table id="student-table">
+      <thead>
+        <tr>
+          <th>Student</th>
+          <th>Team</th>
+          <th>Level</th>
+          <th>Mentor</th>
+          <th>Shifts (30d)</th>
+          <th>Total Hours (30d)</th>
+          <th>Avg Weekly Hours</th>
+          <th>Avg Shift Length</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="student-table-body"></tbody>
+    </table>
+
+    <div id="charts-container"></div>
+  </main>
+
+  <script src="hours.js"></script>
+</body>
+</html>
