@@ -229,6 +229,17 @@ tr:last-child td {
   margin-top: 28px;
 }
 
+.team-group-heading {
+  margin: 36px 0 0;
+  font-size: 1.3rem;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.team-group-heading:first-child {
+  margin-top: 0;
+}
+
 @media (max-width: 900px) {
   .charts {
     grid-template-columns: 1fr;

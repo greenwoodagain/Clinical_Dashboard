@@ -2,7 +2,7 @@
   "edits_pct_threshold": 8,
   "teams": {
     "Team 27": {
-      "generated_at": "2026-12-12T04:06:05.973117+00:00",
+      "generated_at": "2026-12-13T04:22:49.221553+00:00",
       "students": [
         {
           "name": "Benjamin Jasper",
@@ -158,15 +158,6 @@
           "flagged": false
         },
         {
-          "name": "Demarques Sanders",
-          "team": "Team 27",
-          "self_adjustments": 1,
-          "self_added_shifts": 0,
-          "total_edits": 1,
-          "edits_pct": 6.0,
-          "flagged": false
-        },
-        {
           "name": "Senah Abu-Samra",
           "team": "Team 27",
           "self_adjustments": 1,
@@ -268,7 +259,7 @@
       ]
     },
     "Team 28": {
-      "generated_at": "2026-12-12T04:21:18.921169+00:00",
+      "generated_at": "2026-12-13T04:22:49.266222+00:00",
       "students": [
         {
           "name": "Lauren Davis",
@@ -352,7 +343,7 @@
           "flagged": true
         },
         {
-          "name": "Omolara Shola-Elufisan",
+          "name": "Omolara Araromi",
           "team": "Team 28",
           "self_adjustments": 2,
           "self_added_shifts": 0,
@@ -453,5 +444,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-12T04:21:18.921704+00:00"
+  "generated_at": "2026-12-13T04:22:49.266478+00:00"
 }

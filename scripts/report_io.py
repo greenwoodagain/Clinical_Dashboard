@@ -10,6 +10,43 @@ def slugify(team: str) -> str:
     return re.sub(r"[^a-z0-9]", "", team.lower())
 
 
+# Known name variants across source reports (married/legal name changes, or
+# typos in a particular export) mapped to the canonical name used in the
+# mentor lists (data/*_mentors.csv). Applied by normalize_name below so every
+# report-processing script stays consistent.
+NAME_CORRECTIONS = {
+    "Kortney Rodgers": "Kourtney Rodgers",
+    "Emma Kowieski": "Emma Langenohl",
+    "Omolara Shola-Elufisan": "Omolara Araromi",
+}
+
+
+# Students whose ResQ/case records sometimes appear under the wrong team
+# (e.g. a dual-enrollment artifact in the source system) - only ever show
+# them under their real team, suppressing them elsewhere.
+STUDENT_TEAM_OVERRIDES = {
+    "Demarques Sanders": "Team 28",
+}
+
+
+def belongs_to_team(name: str, team: str) -> bool:
+    """True unless this student has a known-correct team different from `team`."""
+    return STUDENT_TEAM_OVERRIDES.get(name, team) == team
+
+
+def normalize_name(raw) -> str:
+    """ResQ/export names come as 'Last, First' - convert to 'First Last' and
+    apply any known corrections so every report matches the same mentor
+    list entry for a given student."""
+    raw = str(raw).strip()
+    if "," in raw:
+        last, first = raw.split(",", 1)
+        name = f"{first.strip()} {last.strip()}"
+    else:
+        name = raw
+    return NAME_CORRECTIONS.get(name, name)
+
+
 def find_header_row(rows, required_header: str):
     """rows: list of lists (raw values). Returns (header_list, data_rows)."""
     for i, row in enumerate(rows):

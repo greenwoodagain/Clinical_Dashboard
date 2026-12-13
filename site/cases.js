@@ -105,8 +105,16 @@ function colorForCase(actual, required, preferred) {
   return "#b42318"; // neither met
 }
 
+// Percent of the required number, capped at 100 — once required is met the
+// bar is flush right regardless of how far past required/preferred the
+// student actually is (color carries that distinction instead).
+function percentOfRequired(actual, required) {
+  if (required <= 0) return 100;
+  return Math.min(100, (actual / required) * 100);
+}
+
 let chartInstances = [];
-const BAR_HEIGHT_PX = 22;
+const CHART_HEIGHT_PX = 620;
 
 function renderCharts() {
   chartInstances.forEach((c) => c.destroy());
@@ -118,29 +126,44 @@ function renderCharts() {
   const teams =
     activeTeam === ALL_STUDENTS_LABEL ? Object.keys(allData.teams) : [activeTeam];
 
-  allData.case_types.forEach((caseType) => {
+  teams.forEach((team) => {
+    const teamData = allData.teams[team];
+    if (!teamData) return;
+
+    const students = studentsForTeam(team);
+    if (students.length === 0) return;
+
+    const heading = document.createElement("h2");
+    heading.className = "team-group-heading";
+    heading.textContent = team;
+    container.appendChild(heading);
+
     const section = document.createElement("section");
     section.className = "charts";
 
-    teams.forEach((team) => {
-      const teamData = allData.teams[team];
-      if (!teamData) return;
-
-      const thresholds = teamData.thresholds[caseType];
-      const students = studentsForTeam(team);
-      if (students.length === 0) return;
-
-      const labels = students.map((s) => s.name);
-      const values = students.map((s) => s.cases[caseType] ?? 0);
-      const chartHeight = Math.max(students.length * BAR_HEIGHT_PX, 120);
+    students.forEach((student) => {
+      const labels = allData.case_types;
+      const percents = labels.map((caseType) => {
+        const thresholds = teamData.thresholds[caseType];
+        const actual = student.cases[caseType] ?? 0;
+        return percentOfRequired(actual, thresholds.required);
+      });
+      const colors = labels.map((caseType) => {
+        const thresholds = teamData.thresholds[caseType];
+        const actual = student.cases[caseType] ?? 0;
+        return colorForCase(actual, thresholds.required, thresholds.preferred);
+      });
+      const tooltipText = labels.map((caseType) => {
+        const thresholds = teamData.thresholds[caseType];
+        const actual = student.cases[caseType] ?? 0;
+        return `${actual} actual (required ${thresholds.required}, preferred ${thresholds.preferred})`;
+      });
 
       const card = document.createElement("div");
       card.className = "chart-card";
       card.innerHTML = `
-        <h2>${team} — ${caseType}
-          <span class="chart-sub">(required ${thresholds.required}, preferred ${thresholds.preferred})</span>
-        </h2>
-        <div class="chart-scroll" style="height:${chartHeight}px">
+        <h2>${student.name} <span class="chart-sub">${student.mentor}</span></h2>
+        <div class="chart-scroll" style="height:${CHART_HEIGHT_PX}px">
           <canvas></canvas>
         </div>
       `;
@@ -148,19 +171,11 @@ function renderCharts() {
 
       const canvas = card.querySelector("canvas");
       chartInstances.push(
-        buildChart(canvas, {
-          labels,
-          values,
-          colors: values.map((v) => colorForCase(v, thresholds.required, thresholds.preferred)),
-          required: thresholds.required,
-          preferred: thresholds.preferred,
-        })
+        buildChart(canvas, { labels, percents, colors, tooltipText })
       );
     });
 
-    if (section.children.length > 0) {
-      container.appendChild(section);
-    }
+    container.appendChild(section);
   });
 }
 
@@ -171,26 +186,17 @@ function buildChart(canvas, cfg) {
       labels: cfg.labels,
       datasets: [
         {
-          label: "Actual",
-          data: cfg.values,
+          label: "% of required",
+          data: cfg.percents,
           backgroundColor: cfg.colors,
           borderRadius: 3,
         },
         {
           type: "line",
-          label: `Required (${cfg.required})`,
-          data: cfg.labels.map(() => cfg.required),
+          label: "Required met (100%)",
+          data: cfg.labels.map(() => 100),
           borderColor: "#6b7280",
           borderDash: [6, 4],
-          borderWidth: 2,
-          pointRadius: 0,
-        },
-        {
-          type: "line",
-          label: `Preferred (${cfg.preferred})`,
-          data: cfg.labels.map(() => cfg.preferred),
-          borderColor: "#2b59c3",
-          borderDash: [2, 2],
           borderWidth: 2,
           pointRadius: 0,
         },
@@ -203,9 +209,17 @@ function buildChart(canvas, cfg) {
       animation: false,
       plugins: {
         legend: { position: "top" },
+        tooltip: {
+          callbacks: {
+            label: (ctx) => {
+              if (ctx.dataset.label !== "% of required") return ctx.dataset.label;
+              return cfg.tooltipText[ctx.dataIndex];
+            },
+          },
+        },
       },
       scales: {
-        x: { beginAtZero: true },
+        x: { min: 0, max: 100, ticks: { callback: (v) => `${v}%` } },
         y: { ticks: { autoSkip: false } },
       },
     },

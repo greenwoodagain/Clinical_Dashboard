@@ -28,7 +28,7 @@
   ],
   "teams": {
     "Team 27": {
-      "generated_at": "2026-12-13T00:54:11.465041+00:00",
+      "generated_at": "2026-12-13T04:11:40.640556+00:00",
       "case_types": [
         "Total Anes Cases",
         "Total Clinical Hours",
@@ -159,20 +159,19 @@
         }
       },
       "mentors": [
-        "Dr. Daniel King",
-        "Dr. Franklin McShane",
-        "Dr. Jennifer Greenwood",
-        "Dr. Kristina Atencio",
-        "Dr. Kristine Tierney",
-        "Dr. Kyle Matuszewski",
-        "Dr. Lori Anderson",
-        "Dr. Michael Ledvina",
-        "Dr. Mohammad Zeina",
-        "Dr. Pamela Chambers",
-        "Dr. Peter Ferszt",
-        "Dr. Peter Kallio",
-        "Dr. Ryan MacCracken",
-        "Dr. Stephen Flaherty",
+        "Dr. Anderson",
+        "Dr. Atencio",
+        "Dr. Chambers",
+        "Dr. Ferszt",
+        "Dr. Flaherty",
+        "Dr. Greenwood",
+        "Dr. Kallio",
+        "Dr. King",
+        "Dr. Ledvina",
+        "Dr. MacCracken",
+        "Dr. Matuszewski",
+        "Dr. McShane",
+        "Dr. Zeina",
         "Instructor Andy Briggs",
         "Instructor Romy Briggs"
       ],
@@ -180,7 +179,7 @@
         {
           "name": "Amblessed Nwaeme",
           "team": "Team 27",
-          "mentor": "Dr. Pamela Chambers",
+          "mentor": "Dr. Chambers",
           "cases": {
             "Total Anes Cases": 757.0,
             "Total Clinical Hours": 2145.7,
@@ -212,7 +211,7 @@
         {
           "name": "Ashley Padgett",
           "team": "Team 27",
-          "mentor": "Dr. Kristina Atencio",
+          "mentor": "Dr. Atencio",
           "cases": {
             "Total Anes Cases": 740.0,
             "Total Clinical Hours": 2295.8,
@@ -244,7 +243,7 @@
         {
           "name": "Ayyob Dahmash",
           "team": "Team 27",
-          "mentor": "Dr. Peter Ferszt",
+          "mentor": "Dr. Ferszt",
           "cases": {
             "Total Anes Cases": 570.0,
             "Total Clinical Hours": 1972.5,
@@ -308,7 +307,7 @@
         {
           "name": "Bisola Babatunde",
           "team": "Team 27",
-          "mentor": "Dr. Pamela Chambers",
+          "mentor": "Dr. Chambers",
           "cases": {
             "Total Anes Cases": 756.0,
             "Total Clinical Hours": 2248.4,
@@ -340,7 +339,7 @@
         {
           "name": "Casey Toohey",
           "team": "Team 27",
-          "mentor": "Dr. Peter Ferszt",
+          "mentor": "Dr. Ferszt",
           "cases": {
             "Total Anes Cases": 876.0,
             "Total Clinical Hours": 2163.1,
@@ -372,7 +371,7 @@
         {
           "name": "Chelsie Nunez",
           "team": "Team 27",
-          "mentor": "Dr. Lori Anderson",
+          "mentor": "Dr. Anderson",
           "cases": {
             "Total Anes Cases": 704.0,
             "Total Clinical Hours": 1976.1,
@@ -404,7 +403,7 @@
         {
           "name": "Christopher Flynn",
           "team": "Team 27",
-          "mentor": "Dr. Pamela Chambers",
+          "mentor": "Dr. Chambers",
           "cases": {
             "Total Anes Cases": 706.0,
             "Total Clinical Hours": 1937.0,
@@ -436,7 +435,7 @@
         {
           "name": "Chrystelle Paul",
           "team": "Team 27",
-          "mentor": "Dr. Daniel King",
+          "mentor": "Dr. King",
           "cases": {
             "Total Anes Cases": 613.0,
             "Total Clinical Hours": 1922.7,
@@ -468,7 +467,7 @@
         {
           "name": "Daniel Foo",
           "team": "Team 27",
-          "mentor": "Dr. Peter Kallio",
+          "mentor": "Dr. Kallio",
           "cases": {
             "Total Anes Cases": 683.0,
             "Total Clinical Hours": 2175.6,
@@ -500,7 +499,7 @@
         {
           "name": "Danielle Satler",
           "team": "Team 27",
-          "mentor": "Dr. Peter Ferszt",
+          "mentor": "Dr. Ferszt",
           "cases": {
             "Total Anes Cases": 822.0,
             "Total Clinical Hours": 2186.7,
@@ -564,7 +563,7 @@
         {
           "name": "Edgar Del Real",
           "team": "Team 27",
-          "mentor": "Dr. Peter Kallio",
+          "mentor": "Dr. Kallio",
           "cases": {
             "Total Anes Cases": 742.0,
             "Total Clinical Hours": 2263.4,
@@ -596,7 +595,7 @@
         {
           "name": "Emily Filpo",
           "team": "Team 27",
-          "mentor": "Dr. Ryan MacCracken",
+          "mentor": "Dr. MacCracken",
           "cases": {
             "Total Anes Cases": 739.0,
             "Total Clinical Hours": 1967.9,
@@ -628,7 +627,7 @@
         {
           "name": "Eric Rush",
           "team": "Team 27",
-          "mentor": "Dr. Michael Ledvina",
+          "mentor": "Dr. Ledvina",
           "cases": {
             "Total Anes Cases": 723.0,
             "Total Clinical Hours": 2024.4,
@@ -660,7 +659,7 @@
         {
           "name": "Errick Herron",
           "team": "Team 27",
-          "mentor": "Dr. Peter Ferszt",
+          "mentor": "Dr. Ferszt",
           "cases": {
             "Total Anes Cases": 586.0,
             "Total Clinical Hours": 1920.9,
@@ -692,7 +691,7 @@
         {
           "name": "Grace Park",
           "team": "Team 27",
-          "mentor": "Dr. Michael Ledvina",
+          "mentor": "Dr. Ledvina",
           "cases": {
             "Total Anes Cases": 789.0,
             "Total Clinical Hours": 2232.7,
@@ -724,7 +723,7 @@
         {
           "name": "Graham Danemayer",
           "team": "Team 27",
-          "mentor": "Dr. Kyle Matuszewski",
+          "mentor": "Dr. Matuszewski",
           "cases": {
             "Total Anes Cases": 742.0,
             "Total Clinical Hours": 2164.2,
@@ -756,7 +755,7 @@
         {
           "name": "Hannah Suh",
           "team": "Team 27",
-          "mentor": "Dr. Mohammad Zeina",
+          "mentor": "Dr. Zeina",
           "cases": {
             "Total Anes Cases": 699.0,
             "Total Clinical Hours": 2280.3,
@@ -788,7 +787,7 @@
         {
           "name": "Heidrun Klint",
           "team": "Team 27",
-          "mentor": "Dr. Franklin McShane",
+          "mentor": "Dr. McShane",
           "cases": {
             "Total Anes Cases": 535.0,
             "Total Clinical Hours": 2087.6,
@@ -820,7 +819,7 @@
         {
           "name": "Ian Kandzora",
           "team": "Team 27",
-          "mentor": "Dr. Ryan MacCracken",
+          "mentor": "Dr. MacCracken",
           "cases": {
             "Total Anes Cases": 784.0,
             "Total Clinical Hours": 2298.3,
@@ -852,7 +851,7 @@
         {
           "name": "Jehri Buss",
           "team": "Team 27",
-          "mentor": "Dr. Peter Ferszt",
+          "mentor": "Dr. Ferszt",
           "cases": {
             "Total Anes Cases": 629.0,
             "Total Clinical Hours": 2104.6,
@@ -884,7 +883,7 @@
         {
           "name": "Jeremy Ha",
           "team": "Team 27",
-          "mentor": "Dr. Stephen Flaherty",
+          "mentor": "Dr. Flaherty",
           "cases": {
             "Total Anes Cases": 759.0,
             "Total Clinical Hours": 2009.7,
@@ -916,7 +915,7 @@
         {
           "name": "Jiali Sun",
           "team": "Team 27",
-          "mentor": "Dr. Kyle Matuszewski",
+          "mentor": "Dr. Matuszewski",
           "cases": {
             "Total Anes Cases": 771.0,
             "Total Clinical Hours": 2009.5,
@@ -948,7 +947,7 @@
         {
           "name": "Juliana Spricigo",
           "team": "Team 27",
-          "mentor": "Dr. Daniel King",
+          "mentor": "Dr. King",
           "cases": {
             "Total Anes Cases": 815.0,
             "Total Clinical Hours": 2260.4,
@@ -980,7 +979,7 @@
         {
           "name": "Kaitlin Gradberg",
           "team": "Team 27",
-          "mentor": "Dr. Kristine Tierney",
+          "mentor": "Dr. Flaherty",
           "cases": {
             "Total Anes Cases": 683.0,
             "Total Clinical Hours": 1979.9,
@@ -1012,7 +1011,7 @@
         {
           "name": "Kayli Shotts",
           "team": "Team 27",
-          "mentor": "Dr. Jennifer Greenwood",
+          "mentor": "Dr. Greenwood",
           "cases": {
             "Total Anes Cases": 750.0,
             "Total Clinical Hours": 2133.8,
@@ -1076,7 +1075,7 @@
         {
           "name": "Khrystyna Trinchuk",
           "team": "Team 27",
-          "mentor": "Dr. Jennifer Greenwood",
+          "mentor": "Dr. Greenwood",
           "cases": {
             "Total Anes Cases": 696.0,
             "Total Clinical Hours": 2469.1,
@@ -1108,7 +1107,7 @@
         {
           "name": "Kierra Cartright",
           "team": "Team 27",
-          "mentor": "Dr. Michael Ledvina",
+          "mentor": "Dr. Ledvina",
           "cases": {
             "Total Anes Cases": 470.0,
             "Total Clinical Hours": 1652.5,
@@ -1140,7 +1139,7 @@
         {
           "name": "Kimberly Boit",
           "team": "Team 27",
-          "mentor": "Dr. Daniel King",
+          "mentor": "Dr. King",
           "cases": {
             "Total Anes Cases": 703.0,
             "Total Clinical Hours": 2028.6,
@@ -1172,7 +1171,7 @@
         {
           "name": "Leah Dunn",
           "team": "Team 27",
-          "mentor": "Dr. Kristina Atencio",
+          "mentor": "Dr. Atencio",
           "cases": {
             "Total Anes Cases": 687.0,
             "Total Clinical Hours": 1958.0,
@@ -1204,7 +1203,7 @@
         {
           "name": "Lejla Brka",
           "team": "Team 27",
-          "mentor": "Dr. Michael Ledvina",
+          "mentor": "Dr. Ledvina",
           "cases": {
             "Total Anes Cases": 467.0,
             "Total Clinical Hours": 1617.0,
@@ -1236,7 +1235,7 @@
         {
           "name": "Miatz Saint-Fleur",
           "team": "Team 27",
-          "mentor": "Dr. Pamela Chambers",
+          "mentor": "Dr. Chambers",
           "cases": {
             "Total Anes Cases": 818.0,
             "Total Clinical Hours": 1942.9,
@@ -1268,7 +1267,7 @@
         {
           "name": "Odalys Ortiz",
           "team": "Team 27",
-          "mentor": "Dr. Daniel King",
+          "mentor": "Dr. King",
           "cases": {
             "Total Anes Cases": 736.0,
             "Total Clinical Hours": 1910.3,
@@ -1300,7 +1299,7 @@
         {
           "name": "Oyinkansola Olorunfemi",
           "team": "Team 27",
-          "mentor": "Dr. Pamela Chambers",
+          "mentor": "Dr. Chambers",
           "cases": {
             "Total Anes Cases": 668.0,
             "Total Clinical Hours": 1913.6,
@@ -1332,7 +1331,7 @@
         {
           "name": "Rochelle Sia",
           "team": "Team 27",
-          "mentor": "Dr. Daniel King",
+          "mentor": "Dr. King",
           "cases": {
             "Total Anes Cases": 667.0,
             "Total Clinical Hours": 2051.3,
@@ -1364,7 +1363,7 @@
         {
           "name": "Ruben Cruz",
           "team": "Team 27",
-          "mentor": "Dr. Stephen Flaherty",
+          "mentor": "Dr. Flaherty",
           "cases": {
             "Total Anes Cases": 860.0,
             "Total Clinical Hours": 2358.0,
@@ -1396,7 +1395,7 @@
         {
           "name": "Senah Abu-Samra",
           "team": "Team 27",
-          "mentor": "Dr. Peter Ferszt",
+          "mentor": "Dr. Ferszt",
           "cases": {
             "Total Anes Cases": 663.0,
             "Total Clinical Hours": 2143.1,
@@ -1460,7 +1459,7 @@
         {
           "name": "Teanna Harris",
           "team": "Team 27",
-          "mentor": "Dr. Lori Anderson",
+          "mentor": "Dr. Anderson",
           "cases": {
             "Total Anes Cases": 757.0,
             "Total Clinical Hours": 2099.8,
@@ -1492,7 +1491,7 @@
         {
           "name": "Thi Dam",
           "team": "Team 27",
-          "mentor": "Dr. Peter Kallio",
+          "mentor": "Dr. Kallio",
           "cases": {
             "Total Anes Cases": 605.0,
             "Total Clinical Hours": 2055.6,
@@ -1524,7 +1523,7 @@
         {
           "name": "Tia Muller",
           "team": "Team 27",
-          "mentor": "Dr. Peter Kallio",
+          "mentor": "Dr. Kallio",
           "cases": {
             "Total Anes Cases": 390.0,
             "Total Clinical Hours": 1323.8,
@@ -1556,7 +1555,7 @@
         {
           "name": "Tyreka Davis",
           "team": "Team 27",
-          "mentor": "Dr. Pamela Chambers",
+          "mentor": "Dr. Chambers",
           "cases": {
             "Total Anes Cases": 767.0,
             "Total Clinical Hours": 2155.4,
@@ -1588,7 +1587,7 @@
         {
           "name": "Yasmin Greene",
           "team": "Team 27",
-          "mentor": "Dr. Peter Ferszt",
+          "mentor": "Dr. Ferszt",
           "cases": {
             "Total Anes Cases": 514.0,
             "Total Clinical Hours": 1453.1,
@@ -1620,7 +1619,7 @@
       ]
     },
     "Team 28": {
-      "generated_at": "2026-12-13T00:55:00.523633+00:00",
+      "generated_at": "2026-12-13T04:11:40.788396+00:00",
       "case_types": [
         "Total Anes Cases",
         "Total Clinical Hours",
@@ -1763,7 +1762,6 @@
         "Dr. MacCracken",
         "Dr. Matuszewski",
         "Dr. Privette",
-        "Dr. Tierney",
         "Dr. Zeina",
         "Instructor Andy Briggs",
         "Instructor Romy Briggs",
@@ -1805,7 +1803,7 @@
         {
           "name": "Alisia Big",
           "team": "Team 28",
-          "mentor": "Dr. Tierney",
+          "mentor": "Dr. Kallio",
           "cases": {
             "Total Anes Cases": 52.0,
             "Total Clinical Hours": 183.2,
@@ -2029,7 +2027,7 @@
         {
           "name": "Catherine Sebastian",
           "team": "Team 28",
-          "mentor": "Unassigned",
+          "mentor": "Instructor Romy Briggs",
           "cases": {
             "Total Anes Cases": 53.0,
             "Total Clinical Hours": 194.4,
@@ -2317,7 +2315,7 @@
         {
           "name": "Emma Langenohl",
           "team": "Team 28",
-          "mentor": "Unassigned",
+          "mentor": "Dr. Kallio",
           "cases": {
             "Total Anes Cases": 71.0,
             "Total Clinical Hours": 198.1,
@@ -2603,9 +2601,9 @@
           }
         },
         {
-          "name": "Kortney Rodgers",
+          "name": "Kourtney Rodgers",
           "team": "Team 28",
-          "mentor": "Unassigned",
+          "mentor": "Dr. Chambers",
           "cases": {
             "Total Anes Cases": 87.0,
             "Total Clinical Hours": 188.8,
@@ -2925,7 +2923,7 @@
         {
           "name": "Omolara Araromi",
           "team": "Team 28",
-          "mentor": "Unassigned",
+          "mentor": "Dr. Atencio",
           "cases": {
             "Total Anes Cases": 50.0,
             "Total Clinical Hours": 204.9,
@@ -3405,7 +3403,7 @@
         {
           "name": "Zhaine Toda",
           "team": "Team 28",
-          "mentor": "Unassigned",
+          "mentor": "Dr. MacCracken",
           "cases": {
             "Total Anes Cases": 61.0,
             "Total Clinical Hours": 195.9,
@@ -3437,5 +3435,5 @@
       ]
     }
   },
-  "generated_at": "2026-12-13T00:55:00.524016+00:00"
+  "generated_at": "2026-12-13T04:11:40.789087+00:00"
 }

@@ -26,7 +26,7 @@ from pathlib import Path
 
 import openpyxl
 
-from report_io import slugify, to_float
+from report_io import normalize_name, slugify, to_float
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_JSON = PROJECT_ROOT / "site" / "cases.json"
@@ -66,12 +66,18 @@ CASE_TYPES = [
 ]
 
 
-def normalize_name(raw: str) -> str:
-    raw = str(raw).strip()
-    if "," in raw:
-        last, first = raw.split(",", 1)
-        return f"{first.strip()} {last.strip()}"
-    return raw
+def match_mentor(name: str, mentors: dict):
+    """Exact match first; otherwise fall back to first+last name only, since
+    this report sometimes omits a student's middle name that other reports
+    (and our mentor lists) include."""
+    if name in mentors:
+        return mentors[name]
+    first, last = name.split()[0], name.split()[-1]
+    for student, mentor in mentors.items():
+        sparts = student.split()
+        if sparts[0] == first and sparts[-1] == last:
+            return mentor
+    return None
 
 
 def load_mentors(path: Path) -> dict:
@@ -123,7 +129,7 @@ def process(report_path: Path, team: str, mentors_path: Path) -> dict:
         name = normalize_name(name_cell)
         cases = {case: to_float(row[idx].value) for case, idx in col_index.items()}
 
-        mentor = mentors.get(name)
+        mentor = match_mentor(name, mentors)
         if mentor is None:
             print(
                 f"WARNING: {name} has no mentor listed in {mentors_path}",

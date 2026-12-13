@@ -26,7 +26,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from report_io import read_rows, slugify, to_float, to_int
+from report_io import belongs_to_team, normalize_name, read_rows, slugify, to_float, to_int
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_JSON = PROJECT_ROOT / "site" / "shift_edits.json"
@@ -36,14 +36,6 @@ EDITS_PCT_THRESHOLD = 8
 REQUIRED_HEADER = "Trainee"
 
 
-def normalize_name(raw: str) -> str:
-    raw = str(raw).strip()
-    if "," in raw:
-        last, first = raw.split(",", 1)
-        return f"{first.strip()} {last.strip()}"
-    return raw
-
-
 def process(report_path: Path, team: str) -> dict:
     rows = read_rows(report_path, REQUIRED_HEADER)
 
@@ -51,7 +43,7 @@ def process(report_path: Path, team: str) -> dict:
 
     for row in rows:
         name = normalize_name(row.get("Trainee", ""))
-        if not name:
+        if not name or not belongs_to_team(name, team):
             continue
 
         self_adjustments = to_int(row.get("Self-Adjustments"))

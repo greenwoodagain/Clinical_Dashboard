@@ -24,7 +24,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from report_io import read_rows, slugify, to_float, to_int
+from report_io import belongs_to_team, normalize_name, read_rows, slugify, to_float, to_int
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
@@ -36,14 +36,6 @@ WEEKS_IN_REPORT = 4
 
 REQUIRED_HEADER = "User"
 VIOLATION_COLUMNS = ["24+4hr Violations", "80hr Violations", "No Days Off", "Short Break"]
-
-
-def normalize_name(raw: str) -> str:
-    raw = str(raw).strip()
-    if "," in raw:
-        last, first = raw.split(",", 1)
-        return f"{first.strip()} {last.strip()}"
-    return raw
 
 
 def load_mentors(path: Path) -> dict:
@@ -70,7 +62,7 @@ def process(report_path: Path, team: str, mentors_path: Path) -> dict:
 
     for row in rows:
         name = normalize_name(row.get("User", ""))
-        if not name:
+        if not name or not belongs_to_team(name, team):
             continue
 
         total_shifts = to_int(row.get("Total Shifts"))
