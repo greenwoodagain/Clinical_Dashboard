@@ -15,29 +15,39 @@
   </header>
 
   <nav id="team-tabs" class="tabs"></nav>
-  <button id="mentor-toggle-btn" class="mentor-toggle-btn">Display by Mentor</button>
+  <div class="toggle-row">
+    <button id="mentor-toggle-btn" class="mentor-toggle-btn">Display by Mentor</button>
+    <button id="shift-edits-toggle-btn" class="mentor-toggle-btn">Display Shift Edits</button>
+  </div>
   <nav id="mentor-tabs" class="tabs tabs-secondary hidden"></nav>
 
   <main>
-    <div class="summary" id="summary"></div>
-    <table id="student-table">
-      <thead>
-        <tr>
-          <th>Student</th>
-          <th>Team</th>
-          <th>Level</th>
-          <th>Mentor</th>
-          <th>Shifts (30d)</th>
-          <th>Total Hours (30d)</th>
-          <th>Avg Weekly Hours</th>
-          <th>Avg Shift Length</th>
-          <th>Status</th>
-        </tr>
-      </thead>
-      <tbody id="student-table-body"></tbody>
-    </table>
+    <div id="hours-view">
+      <div class="summary" id="summary"></div>
+      <table id="student-table">
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Team</th>
+            <th>Level</th>
+            <th>Mentor</th>
+            <th>Shifts (30d)</th>
+            <th>Total Hours (30d)</th>
+            <th>Avg Weekly Hours</th>
+            <th>Avg Shift Length</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="student-table-body"></tbody>
+      </table>
 
-    <div id="charts-container"></div>
+      <div id="charts-container"></div>
+    </div>
+
+    <div id="shift-edits-view" class="hidden">
+      <p class="meta">Flagged at &ge; 8% of shifts edited over a rolling 3-month period</p>
+      <div id="shift-edits-tables"></div>
+    </div>
   </main>
 
   <script src="hours.js"></script>

@@ -1,16 +1,24 @@
 let allData = { teams: {} };
+let shiftEditsData = { teams: {} };
 let activeTeam = "All Teams";
 let activeMentor = "All";
+let showingShiftEdits = false;
 
 async function loadData() {
-  const res = await fetch("data.json", { cache: "no-store" });
-  allData = await res.json();
+  const [hoursRes, editsRes] = await Promise.all([
+    fetch("data.json", { cache: "no-store" }),
+    fetch("shift_edits.json", { cache: "no-store" }),
+  ]);
+  allData = await hoursRes.json();
+  shiftEditsData = await editsRes.json();
   renderGeneratedAt();
   renderTeamTabs();
   renderMentorTabs();
   renderTable();
   renderCharts();
+  renderShiftEditsTables();
   setupMentorToggle();
+  setupShiftEditsToggle();
 }
 
 function setupMentorToggle() {
@@ -29,6 +37,35 @@ function setupMentorToggle() {
       renderMentorTabs();
       renderTable();
       renderCharts();
+    }
+  };
+}
+
+function setupShiftEditsToggle() {
+  const btn = document.getElementById("shift-edits-toggle-btn");
+  const hoursView = document.getElementById("hours-view");
+  const editsView = document.getElementById("shift-edits-view");
+  const mentorBtn = document.getElementById("mentor-toggle-btn");
+  const mentorTabs = document.getElementById("mentor-tabs");
+  let mentorTabsWereVisible = false;
+
+  btn.onclick = () => {
+    showingShiftEdits = !showingShiftEdits;
+    if (showingShiftEdits) {
+      mentorTabsWereVisible = !mentorTabs.classList.contains("hidden");
+      hoursView.classList.add("hidden");
+      editsView.classList.remove("hidden");
+      mentorBtn.classList.add("hidden");
+      mentorTabs.classList.add("hidden");
+      btn.textContent = "Display Clinical Hours";
+    } else {
+      hoursView.classList.remove("hidden");
+      editsView.classList.add("hidden");
+      mentorBtn.classList.remove("hidden");
+      if (mentorTabsWereVisible) {
+        mentorTabs.classList.remove("hidden");
+      }
+      btn.textContent = "Display Shift Edits";
     }
   };
 }
@@ -63,6 +100,7 @@ function renderTeamTabs() {
       renderMentorTabs();
       renderTable();
       renderCharts();
+      renderShiftEditsTables();
     };
     nav.appendChild(btn);
   });
@@ -256,6 +294,54 @@ function buildChart(canvasId, cfg) {
         y: { ticks: { autoSkip: false } },
       },
     },
+  });
+}
+
+function renderShiftEditsTables() {
+  const container = document.getElementById("shift-edits-tables");
+  if (!container) return;
+  container.innerHTML = "";
+
+  const teams =
+    activeTeam === "All Teams" ? Object.keys(shiftEditsData.teams) : [activeTeam];
+
+  teams.forEach((team) => {
+    const teamData = shiftEditsData.teams[team];
+    if (!teamData) return;
+    const students = teamData.students;
+
+    const section = document.createElement("section");
+    section.className = "edits-table-section";
+    section.innerHTML = `
+      <h3>${team}</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Student</th>
+            <th>Self-Adjustments</th>
+            <th>Self-Added Shifts</th>
+            <th>Total Edits</th>
+            <th>Edits %</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${students
+            .map(
+              (s) => `
+            <tr>
+              <td>${s.name}</td>
+              <td>${s.self_adjustments}</td>
+              <td>${s.self_added_shifts}</td>
+              <td>${s.total_edits}</td>
+              <td class="${s.flagged ? "flagged-cell" : ""}">${s.edits_pct}%</td>
+            </tr>
+          `
+            )
+            .join("")}
+        </tbody>
+      </table>
+    `;
+    container.appendChild(section);
   });
 }
 
