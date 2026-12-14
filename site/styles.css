@@ -266,6 +266,23 @@ tr:last-child td {
   font-weight: 600;
 }
 
+.status-col {
+  text-align: center;
+}
+
+.check-ok, .check-warn {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.check-ok {
+  color: var(--ok);
+}
+
+.check-warn {
+  color: var(--warn);
+}
+
 .charts {
   display: grid;
   grid-template-columns: 1fr 1fr;

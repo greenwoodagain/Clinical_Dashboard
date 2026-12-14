@@ -1,0 +1,369 @@
+{
+  "teams": {
+    "Team 27": {
+      "students": [
+        {
+          "name": "Amblessed Nwaeme",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-12",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Ashley Padgett",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Ayyob Dahmash",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Benjamin Jasper",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-12",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Bisola Babatunde",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Casey Toohey",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Chelsie Nunez",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Christopher Flynn",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 2,
+          "rating": "Missed two weeks in the past month",
+          "compliant": false
+        },
+        {
+          "name": "Chrystelle Paul",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Daniel Foo",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Danielle Satler",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Donald Boston",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Edgar Del Real",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Emily Filpo",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-12",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Eric Rush",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Errick Herron",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-09",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Grace Park",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Graham Danemayer",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Hannah Suh",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Heidrun Klint",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Ian Kandzora",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Jehri Buss",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Jeremy Ha",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-04",
+          "missed_weeks": 1,
+          "rating": "Missed at least one week in the past month",
+          "compliant": false
+        },
+        {
+          "name": "Jiali Sun",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Juliana Spricigo",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Kaitlin Gradberg",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Kayli Shotts",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 1,
+          "rating": "Missed at least one week in the past month",
+          "compliant": false
+        },
+        {
+          "name": "Keasmine Henderson",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Khrystyna Trinchuk",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Kierra Cartright",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-04",
+          "missed_weeks": 1,
+          "rating": "Missed at least one week in the past month",
+          "compliant": false
+        },
+        {
+          "name": "Kimberly Boit",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Leah Dunn",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Lejla Brka",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 1,
+          "rating": "Missed at least one week in the past month",
+          "compliant": false
+        },
+        {
+          "name": "Miatz Saint-Fleur",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Odalys Ortiz",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Oyinkansola Olorunfemi",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-12",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Rochelle Sia",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Ruben Cruz",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Senah Abu-Samra",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-13",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Shania Schmitz",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Teanna Harris",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 1,
+          "rating": "Missed at least one week in the past month",
+          "compliant": false
+        },
+        {
+          "name": "Thi Dam",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-11",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Tia Muller",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-13",
+          "missed_weeks": 0,
+          "rating": "Logging weekly",
+          "compliant": true
+        },
+        {
+          "name": "Tyreka Davis",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 1,
+          "rating": "Missed at least one week in the past month",
+          "compliant": false
+        },
+        {
+          "name": "Yasmin Greene",
+          "team": "Team 27",
+          "most_recent_log": "2026-12-10",
+          "missed_weeks": 1,
+          "rating": "Missed at least one week in the past month",
+          "compliant": false
+        }
+      ]
+    }
+  },
+  "generated_at": "2026-12-14T13:08:14.098346-07:00"
+}

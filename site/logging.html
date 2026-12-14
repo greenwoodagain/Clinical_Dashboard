@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Case Logging Record</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <a class="back-link" href="index.html">&larr; Clinical Training Dashboard</a>
+    <h1>Case Logging Record</h1>
+    <p id="generated-at" class="meta"></p>
+  </header>
+
+  <nav id="team-tabs" class="tabs"></nav>
+
+  <main>
+    <table id="logging-table">
+      <thead>
+        <tr>
+          <th>Student</th>
+          <th>Most Recent Log Date</th>
+          <th>Rating</th>
+          <th class="status-col">Status</th>
+        </tr>
+      </thead>
+      <tbody id="logging-table-body"></tbody>
+    </table>
+  </main>
+
+  <script src="logging.js"></script>
+</body>
+</html>
